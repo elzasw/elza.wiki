@@ -15,4 +15,4 @@ V případě zájmu o účast na jednání pište na email: elza-podpora at ligh
 - [...]
 - [11.6.2024](https://docs.google.com/document/d/1lr5XfnWYfJ5xVmK1AosYgH-ayxUllAzFORuVRa6PGCo/edit?usp=sharing)
 
-**Příští jednání: 25.6.2024 v 9:00 Skype**
+**Příští jednání: 25. 6. 2024 v 9:00 Skype**
