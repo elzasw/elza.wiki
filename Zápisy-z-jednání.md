@@ -25,12 +25,20 @@ V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcom
 - [9. 5. 2023](https://docs.google.com/document/d/1MUM3XM_ryuYIYWpKBvkaCdp-0tsdnUjDtnFgQg32l3c/edit?usp=sharing)
 - [30. 5. 2023](https://docs.google.com/document/d/1zSTF01dN7rMy-3XNGQa_tzDwXsrVlCZdwL2Uu4yEpQE/edit?usp=sharing)
 - [13. 6. 2023](https://docs.google.com/document/d/1k1xa0gXAie3AxSmolnLyirr6DLJdZLY6OmgOreErqio/edit?usp=sharing)
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [1. 8. 2023](https://docs.google.com/document/d/1xCr8_wjOltUfXs-giaR62XWZjQmTVUmEC1jPdjK1DDQ/edit?usp=sharing)
+- [5. 9. 2023](https://docs.google.com/document/d/1CBLIPvTrXiVbxkWEQ2ZBmkgviPbJYIFaUz5N_EwTIks/edit?usp=sharing)
+- [10. 10. 2023](https://docs.google.com/document/d/18DyjFUcZOgL5r1dzWzgxKeyMZvv_zeTHBkGkvZHxxA8/edit?usp=sharing)
+- [7. 11. 2023](https://docs.google.com/document/d/1xxHPLnzLCUOrBSsbnL4XA9bTK54hnJg5WglfLzDJNQM/edit?usp=sharing)
+- [5. 12. 2023](https://docs.google.com/document/d/1a2FCsZQ9D5RNMFk2pF09Id11R1hUDWKm1SRJSMrC3Tg/edit?usp=sharing)
+
+
+# 2022
+[bude doplněno]
+
+# 2021
+[bude doplněno]
+
+# 2020
 [bude doplněno]
 
 
