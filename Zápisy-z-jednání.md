@@ -7,18 +7,30 @@ V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcom
 
 # 2024
 
-- [...]
-- [11.6.2024](https://docs.google.com/document/d/1lr5XfnWYfJ5xVmK1AosYgH-ayxUllAzFORuVRa6PGCo/edit?usp=sharing)
+- [9. 1. 2024](https://docs.google.com/document/d/1lE6mJp2VC6UorWfDbbKTaIDL87Ght_Blg1yQV6i1yKk/edit?usp=sharing)
+- [1. 2. 2024](https://docs.google.com/document/d/1FxXQlf1a44LIAPSMHa63jiJgzZwrZOBXNzm4RTx6uV4/edit?usp=sharing)
+- [29. 2. 2024](https://docs.google.com/document/d/1OJPQ_cZ5is0XNMlRphjG5uPm5Xyc7bDYjwfcQ3bt2J4/edit?usp=sharing)
+- [26. 3. 2024](https://docs.google.com/document/d/1z49307T2N-HH6jXHbYmaV7dsLvkMQ9zVgqXeJilkk8M/edit?usp=sharing)
+- [23. 4. 2024](https://docs.google.com/document/d/1B_47Lmjf8w7uvFTOlBCKarmjxj9CT3aRBQ-rXh9_aSc/edit?usp=sharing)
+- [21. 5. 2024](https://docs.google.com/document/d/1RSAKyzfT_mgY4jBNfSSohaw1sNkv7XamUhVlZBpMcqM/edit?usp=sharing)
+- [11. 6. 2024](https://docs.google.com/document/d/1lr5XfnWYfJ5xVmK1AosYgH-ayxUllAzFORuVRa6PGCo/edit?usp=sharing)
 
 
 # 2023
-
-- [4.4.2023](https://docs.google.com/document/d/1rWSSdCNry7oPW_UjogWM2GWEhTHx1gjEbj0hettvfxw/edit?usp=sharing)
-- [23.4.2023](https://docs.google.com/document/d/1INDlyd_Rb3Ct5wbiyXQ_424YcpycXMDkyXRYY7psAVQ/edit?usp=sharing)
-- [9.5.2023](https://docs.google.com/document/d/1MUM3XM_ryuYIYWpKBvkaCdp-0tsdnUjDtnFgQg32l3c/edit?usp=sharing)
-- [30.5.2023](https://docs.google.com/document/d/1zSTF01dN7rMy-3XNGQa_tzDwXsrVlCZdwL2Uu4yEpQE/edit?usp=sharing)
-- [13.6.2023](https://docs.google.com/document/d/1k1xa0gXAie3AxSmolnLyirr6DLJdZLY6OmgOreErqio/edit?usp=sharing)
-
-
+- [24. 1. 2023](https://docs.google.com/document/d/1qOmXhsLGR-ouhCzs0TRwswV4iM-Uehz42h69DM1cqOQ/edit?usp=sharing)
+- [21. 2. 2023](https://docs.google.com/document/d/1eFgWbi2dOpSNNrfSsA-XoDPKr2TSUpLvjwqTOuW34cY/edit?usp=sharing)
+- [7. 3. 2023](https://docs.google.com/document/d/11OfLlWFL2FwnRKLRMiee_sCbAj1QdxC1oluseKgdzhY/edit?usp=sharing)
+- [4. 4. 2023](https://docs.google.com/document/d/1rWSSdCNry7oPW_UjogWM2GWEhTHx1gjEbj0hettvfxw/edit?usp=sharing)
+- [25. 4. 2023](https://docs.google.com/document/d/1INDlyd_Rb3Ct5wbiyXQ_424YcpycXMDkyXRYY7psAVQ/edit?usp=sharing)
+- [9. 5. 2023](https://docs.google.com/document/d/1MUM3XM_ryuYIYWpKBvkaCdp-0tsdnUjDtnFgQg32l3c/edit?usp=sharing)
+- [30. 5. 2023](https://docs.google.com/document/d/1zSTF01dN7rMy-3XNGQa_tzDwXsrVlCZdwL2Uu4yEpQE/edit?usp=sharing)
+- [13. 6. 2023](https://docs.google.com/document/d/1k1xa0gXAie3AxSmolnLyirr6DLJdZLY6OmgOreErqio/edit?usp=sharing)
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+[bude doplněno]
 
 
