@@ -39,6 +39,5 @@ V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcom
 [bude doplněno]
 
 # 2020
-[bude doplněno]
-
-
+[10. 12. 2020](https://docs.google.com/document/d/1nXS9SlfLmmEVID_o0rAUi22STcQMLd_CKFfrirh37ZE/edit?usp=sharing)
+[17. 12. 2020](https://docs.google.com/document/d/1BLHj3xhmQnwdD_gH5EOi5E9by9oGgC-alwzJRxFLK1M/edit?usp=sharing)
