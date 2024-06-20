@@ -13,6 +13,8 @@ Archivy, kde je aplikace ELZA nasazena **v produkčním prostředí**:
  - Masarykův ústav a Archiv AV ČR
  - Archiv bezpečnostních složek
  - Vojenský historický archiv
+ - Archiv Národní knihovny
+ - Archiv Mendelovy univerzity v Brně
  - Národní filmový archiv
  - Archiv České televize
  - Archiv Dopravního podniku hl. m. Prahy
