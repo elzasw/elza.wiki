@@ -2,7 +2,7 @@ Jednání komunity ELZA se účastní zástupci [Odboru archivní správy a spis
 
 V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcomp.cz
 
-**Příští jednání: 25. 6. 2024 v 9:00 Skype**
+**Příští jednání: 9. 7. 2024 v 9:00 Skype**
 
 
 # 2024
