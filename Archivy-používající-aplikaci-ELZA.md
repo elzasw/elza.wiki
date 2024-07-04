@@ -15,6 +15,13 @@ Archivy, kde je aplikace ELZA nasazena **v produkčním prostředí**:
  - Vojenský historický archiv
  - Archiv Národní knihovny
  - Archiv Mendelovy univerzity v Brně
+ - Archiv Moravské Galerie v Brně
+ - Archiv Jednoty bratrské
  - Národní filmový archiv
  - Archiv České televize
  - Archiv Dopravního podniku hl. m. Prahy
+
+Archivy, kde je **připravována implementace** aplikace ELZA:
+
+ - Archiv Policie ČR
+ - Archiv Centra hasičského hnutí, Přibyslav
