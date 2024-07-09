@@ -15,7 +15,7 @@ V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcom
 - [21. 5. 2024](https://docs.google.com/document/d/1RSAKyzfT_mgY4jBNfSSohaw1sNkv7XamUhVlZBpMcqM/edit?usp=sharing)
 - [11. 6. 2024](https://docs.google.com/document/d/1lr5XfnWYfJ5xVmK1AosYgH-ayxUllAzFORuVRa6PGCo/edit?usp=sharing)
 - [25. 6. 2024](https://docs.google.com/document/d/1uIjOplJ9wCYR6m9QrTwCsaHHzKVmYV-Zq99GeoyLI4k/edit?usp=sharing)
-- [9. 7. 2024]()
+- [9. 7. 2024](https://docs.google.com/document/d/1GSZD3xBGwPEnI7H8o4zBlyaaN-HoMqglZ35CRhZZ8dc/edit?usp=sharing)
 
 # 2023
 - [24. 1. 2023](https://docs.google.com/document/d/1qOmXhsLGR-ouhCzs0TRwswV4iM-Uehz42h69DM1cqOQ/edit?usp=sharing)
