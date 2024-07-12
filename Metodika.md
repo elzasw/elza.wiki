@@ -4,20 +4,22 @@ Implementace ZP vyvolává potřebu vyjasnění dílčích metodických problém
 
 # Dědičnost prvků popisu
 
+## Výstupy
+
 [Způsob uplatnění víceúrovňového popisu při zpracování archiválií](https://docs.google.com/document/d/1l1vBdyTp3ZSuK1ruBfTq_LNq2TOhIMT2QGMb5x-Q-p4/edit?usp=sharing)
 
 Text byl připraven letech 2023–2024 a slouží jako východisko pro konkrétní metodická a technická řešení indexace, vyhledávání a zobrazování informací v příslušných aplikacích a informačních systémech.
 
-## ELZA
+### ELZA
 
 Základní principy víceúrovňového popisu a jejich rozdílný vliv na způsob editace prvků popisu v aplikaci ELZA je popsán v [Dokumentaci](https://elza-doc.lightcomp.cz/next/methodics/zakladni-pravidla/dedicnost-prvku-popisu.html#dedicnost-prvku-popisu).
 
 
-## EAD
+### EAD
 
 Způsob interpretace hodnot prvků popisu ve výměnném formátu EAD je za účelem dosažení jednotného a jednoznačného výkladu dat popsán v [Dokumentaci EAD](https://stands.nacr.cz/ead/CZ_EAD3_PROFILE_20240301/prvky-popisu/dedicnost.html#dedicnost-prvku-popisu).
 
-## ARON
+### ARON
 
 Způsob interpretace hodnot prvků popisu v publikačním software ArchivOnline (ARON) odpovídá potřebám konkrétního nasazení v daném archivu.
 
