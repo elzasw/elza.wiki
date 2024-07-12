@@ -12,15 +12,15 @@ Text byl připraven letech 2023–2024 a slouží jako východisko pro konkrétn
 
 ### ELZA
 
-Základní principy víceúrovňového popisu a jejich rozdílný vliv na způsob editace prvků popisu v aplikaci ELZA je popsán v [Dokumentaci](https://elza-doc.lightcomp.cz/next/methodics/zakladni-pravidla/dedicnost-prvku-popisu.html#dedicnost-prvku-popisu).
+Základní principy víceúrovňového popisu a jejich rozdílný vliv na **způsob editace** prvků popisu v aplikaci ELZA je popsán v [Dokumentaci](https://elza-doc.lightcomp.cz/next/methodics/zakladni-pravidla/dedicnost-prvku-popisu.html#dedicnost-prvku-popisu).
 
 
 ### EAD
 
-Způsob interpretace hodnot prvků popisu ve výměnném formátu EAD je za účelem dosažení jednotného a jednoznačného výkladu dat popsán v [Dokumentaci EAD](https://stands.nacr.cz/ead/CZ_EAD3_PROFILE_20240301/prvky-popisu/dedicnost.html#dedicnost-prvku-popisu).
+Způsob **interpretace** hodnot prvků popisu **ve výměnném formátu** [EAD](https://stands.nacr.cz/ead/CZ_EAD3_PROFILE_20240301/index.html) je za účelem dosažení jednotného a jednoznačného výkladu dat popsán v [Dokumentaci EAD](https://stands.nacr.cz/ead/CZ_EAD3_PROFILE_20240301/prvky-popisu/dedicnost.html#dedicnost-prvku-popisu).
 
 ### ARON
 
-Způsob interpretace hodnot prvků popisu v publikačním software ArchivOnline (ARON) odpovídá potřebám konkrétního nasazení v daném archivu.
+Způsob **interpretace** hodnot prvků popisu **v publikačním software** [ArchivOnline]() (ARON) odpovídá potřebám konkrétního nasazení v daném archivu.
 
 Za účelem nalezení společných metodických a technických řešení bude téma diskutováno [komunitou ARON](https://github.com/elzasw/aron/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD).
