@@ -8,7 +8,7 @@ Implementace ZP vyvolává potřebu vyjasnění dílčích metodických problém
 
 [Dokument: Způsob uplatnění víceúrovňového popisu při zpracování archiválií](https://docs.google.com/document/d/1l1vBdyTp3ZSuK1ruBfTq_LNq2TOhIMT2QGMb5x-Q-p4/edit?usp=sharing)
 
-Text byl připraven letech [2023–2024](https://github.com/elzasw/elza/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD)2023–2024 a slouží jako východisko pro konkrétní metodická a technická řešení indexace, vyhledávání a zobrazování informací v příslušných aplikacích a informačních systémech.
+Text byl připraven letech [2023–2024](https://github.com/elzasw/elza/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD#2024) a slouží jako východisko pro konkrétní metodická a technická řešení indexace, vyhledávání a zobrazování informací v příslušných aplikacích a informačních systémech.
 
 ### ELZA
 
