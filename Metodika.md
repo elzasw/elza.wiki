@@ -1,8 +1,7 @@
-Základním metodickým východiskem pro rozvoj aplikace ELZA jsou Základní pravidla pro zpracování archiválií
+Základním metodickým východiskem pro vývoj a nasazení aplikace ELZA jsou [Základní pravidla pro zpracování archiválií](https://www.mvcr.cz/clanek/metodiky.aspx?q=Y2hudW09Mw%3d%3d) (ZP).
 
-Během [jednání komunity ELZA](https://github.com/elzasw/elza/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD) ednání komunity ELZA jsou zpracovávány 
+Implementace ZP vyvolává potřebu vyjasnění dílčích metodických problémů, které jsou řešeny v rámci [jednání komunity ELZA](https://github.com/elzasw/elza/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD) a konzultovány s jinými jsou ednání komunity ELZA jsou zpracovávány 
 
-Rozvojové požadavky jsou diskutovány na pravidelných [jednáních](https://github.com/elzasw/elza/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD), kde dochází ke stanovení priorit dalšího vývoje a konkrétních řešení.
 
 [Rozvojové požadavky](https://docs.google.com/document/d/1e6ebcv-H-EuHEkVLWRbWe7W7Vc_oJ9Gg-lspbWmXsNw/edit?usp=sharing)
 
