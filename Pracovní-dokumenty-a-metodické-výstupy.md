@@ -1,0 +1,1 @@
+Během jednání komunity ELZA jsou zpracovávány 
