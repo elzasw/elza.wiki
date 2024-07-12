@@ -21,6 +21,6 @@ Způsob **interpretace** hodnot prvků popisu **ve výměnném formátu** [EAD](
 
 ### ARON
 
-Způsob **interpretace** hodnot prvků popisu **v publikačním software** [ArchivOnline]() (ARON) odpovídá potřebám konkrétního nasazení v daném archivu.
+Způsob **interpretace** hodnot prvků popisu **v publikačním software** [ArchivOnline](https://github.com/elzasw/aron/wiki) (ARON) odpovídá potřebám konkrétního nasazení v daném archivu.
 
 Za účelem nalezení společných metodických a technických řešení bude téma diskutováno [komunitou ARON](https://github.com/elzasw/aron/wiki/Z%C3%A1pisy-z-jedn%C3%A1n%C3%AD).
