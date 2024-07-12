@@ -12,7 +12,7 @@ Text byl připraven letech 2023–2024 a slouží jako východisko pro konkrétn
 
 ### ELZA
 
-Základní principy víceúrovňového popisu a jejich rozdílný vliv na **způsob editace** prvků popisu v aplikaci ELZA je popsán v [Dokumentaci](https://elza-doc.lightcomp.cz/next/methodics/zakladni-pravidla/dedicnost-prvku-popisu.html#dedicnost-prvku-popisu).
+Základní principy víceúrovňového popisu a jejich rozdílný vliv na **způsob editace** prvků popisu v aplikaci ELZA je popsán v [Dokumentaci ELZA](https://elza-doc.lightcomp.cz/next/methodics/zakladni-pravidla/dedicnost-prvku-popisu.html#dedicnost-prvku-popisu).
 
 
 ### EAD
