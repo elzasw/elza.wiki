@@ -3,6 +3,7 @@ Jednání komunity ELZA se účastní zástupci [Odboru archivní správy a spis
 V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcomp.cz
 
 **Příští jednání: 2. 10. 2024 v 9:00 Teams**
+[Odkaz na jednání](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGRjNTk1ZTItNTQ5MC00NzE1LWExOGYtMzk0MzNlNjc0ODRk%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
 
 # 2024
