@@ -1,6 +1,6 @@
 Jednání komunity ELZA se účastní zástupci [Odboru archivní správy a spisové služby Ministerstva vnitra](https://www.mvcr.cz/archivnictvi-a-spisova-sluzba.aspx), koordinátora vývoje aplikace [LightComp v.o.s.](https://www.lightcomp.cz/), a v neposlední řadě zástupci jednotlivých [archivů](https://github.com/elzasw/elza/wiki/Archivy-pou%C5%BE%C3%ADvaj%C3%ADc%C3%AD-aplikaci-ELZA).
 
-V případě zájmu o účast prosím pište na e-mail: elza-podpora at lightcomp.cz
+V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozvánek na jednání prosím pište na e-mail: elza-podpora at lightcomp.cz.
 
 **Příští jednání: 2. 10. 2024 v 9:00 Teams**
 
