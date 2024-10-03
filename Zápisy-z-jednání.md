@@ -2,7 +2,7 @@ Jednání komunity ELZA se účastní zástupci [Odboru archivní správy a spis
 
 V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozvánek na jednání prosím pište na e-mail: elza-podpora at lightcomp.cz.
 
-**Příští jednání: 2. 10. 2024 v 9:00 Teams**
+**Příští jednání: 6. 11. 2024 v 9:00 Teams**
 
 [Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGRjNTk1ZTItNTQ5MC00NzE1LWExOGYtMzk0MzNlNjc0ODRk%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
@@ -19,6 +19,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 - [25. 6. 2024](https://docs.google.com/document/d/1uIjOplJ9wCYR6m9QrTwCsaHHzKVmYV-Zq99GeoyLI4k/edit?usp=sharing)
 - [9. 7. 2024](https://docs.google.com/document/d/1GSZD3xBGwPEnI7H8o4zBlyaaN-HoMqglZ35CRhZZ8dc/edit?usp=sharing)
 - [3. 9. 2024](https://docs.google.com/document/d/1A8mnYDcquZADVGbcjWhCrHqf6C1_xyUGrNS2xv65gpE/edit?usp=sharing)
+- [2. 10. 2024](https://docs.google.com/document/d/1T8vnUTfbvFyJkQhW4aU-DBuq8GeHgPXno_BZSuxp5U0/edit?usp=sharing)
 
 # 2023
 - [24. 1. 2023](https://docs.google.com/document/d/1qOmXhsLGR-ouhCzs0TRwswV4iM-Uehz42h69DM1cqOQ/edit?usp=sharing)
