@@ -7,7 +7,6 @@ Archivy, kde je aplikace ELZA nasazena **v produkčním prostředí**:
  - Státní oblastní archiv v Praze
  - Ústav dějin Univerzity Karlovy a Archiv Univerzity Karlovy
  - Archiv Národního technického muzea
- - Archiv Kanceláře prezidenta republiky
  - Literární archiv Památníku Národního písemnictví
  - Archiv Biskupství brněnského
  - Masarykův ústav a Archiv AV ČR
