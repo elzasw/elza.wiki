@@ -21,6 +21,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 - [3. 9. 2024](https://docs.google.com/document/d/1A8mnYDcquZADVGbcjWhCrHqf6C1_xyUGrNS2xv65gpE/edit?usp=sharing)
 - [2. 10. 2024](https://docs.google.com/document/d/1T8vnUTfbvFyJkQhW4aU-DBuq8GeHgPXno_BZSuxp5U0/edit?usp=sharing)
 - [6. 11. 2024](https://docs.google.com/document/d/1mWduJirvHBRUPqOdjfcC9N0YhTN7IkJCnja35fR3Eec/edit?usp=sharing)
+- [3. 12. 2024](https://docs.google.com/document/d/13sP1uzb_3RR2POM5s-6mzkhPHAk5rQ1JB3GGVO7HqS0/edit?usp=sharing)
 
 # 2023
 - [24. 1. 2023](https://docs.google.com/document/d/1qOmXhsLGR-ouhCzs0TRwswV4iM-Uehz42h69DM1cqOQ/edit?usp=sharing)
