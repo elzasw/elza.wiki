@@ -25,3 +25,4 @@ Archivy, kde je **připravována implementace** aplikace ELZA:
 
  - Archiv Policie ČR
  - Archiv Centra hasičského hnutí, Přibyslav
+ - Letiště Praha, a. s.
