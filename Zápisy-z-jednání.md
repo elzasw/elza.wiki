@@ -4,7 +4,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 
 **Příští jednání: 11. 3. 2025 v 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjZlZGRmNWEtMzY3NC00YWI2LTg0OGQtYTViN2U5ZTk2Y2I0%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
+[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDBhMmVmMjEtM2ExNy00OGNmLTgyMWUtYTlkZTVkNzA0ZWJi%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
 
 # 2025
