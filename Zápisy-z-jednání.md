@@ -10,6 +10,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 # 2025
 - [14. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EbjGmA5etbtOnxyxb_p3KaABimABdlWxQ-a32hnRRYKnAw?e=C186Yk)
 - [4. 2. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EXs-SKR41AlOgWUQ4EPBrA4Bn2QSqtAKtvVPM24sNu9FCg?e=ohVzKr)
+- [11. 3. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EbYeLm6-pGBCjggrF4QqWbEBwqmjeAeG1XiVUKl59yD0jA?e=eQ9vhO)
 
 # 2024
 - [9. 1. 2024](https://docs.google.com/document/d/1lE6mJp2VC6UorWfDbbKTaIDL87Ght_Blg1yQV6i1yKk/edit?usp=sharing)
