@@ -1,4 +1,4 @@
-Archivy, kde je aplikace ELZA nasazena **v produkčním prostředí**:
+Archivy a další instituce, kde je aplikace ELZA nasazena **v produkčním prostředí**:
 
  - Státní oblastní archiv v Hradci Králové
  - Moravský zemský archiv v Brně
@@ -20,9 +20,10 @@ Archivy, kde je aplikace ELZA nasazena **v produkčním prostředí**:
  - Národní filmový archiv
  - Archiv České televize
  - Archiv Dopravního podniku hl. m. Prahy
+ - Letiště Praha, a. s.
 
 Archivy, kde je **připravována implementace** aplikace ELZA:
-
+ - Archiv Senátu Parlamentu ČR
  - Archiv Policie ČR
  - Archiv Centra hasičského hnutí, Přibyslav
- - Letiště Praha, a. s.
+ 
