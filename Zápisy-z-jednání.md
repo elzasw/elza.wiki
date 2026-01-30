@@ -4,8 +4,10 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 
 **Příští jednání: 27. 1. 2026 v 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWUzODk2M2MtYzBhNC00NjIwLWIyZjItNWZkYjQ2NWI2YmU1%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
+[Připojit se k online schůzce](https://teams.microsoft.com/meet/33418574326232?p=qd3GsjVFEwh4Ky1rc4)
 
+# 2026
+- [27. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQA9uf7ciFuPS5CA4VClqktPASsxFwoYcTa_WkKF4EvXGyE?e=1uoQNY)
 
 # 2025
 - [14. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EbjGmA5etbtOnxyxb_p3KaABimABdlWxQ-a32hnRRYKnAw?e=C186Yk)
