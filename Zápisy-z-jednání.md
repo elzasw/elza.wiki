@@ -4,7 +4,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 
 **Příští jednání: 19. 5. 2026 v 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/meet/38380273778808?p=G2A2xfJB7j6XTWkcwV)
+[Připojit se k online schůzce](https://teams.microsoft.com/meet/395509527397147?p=1yC3iaVqqSagRuR8jD)
 
 # 2026
 - [27. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQA9uf7ciFuPS5CA4VClqktPASsxFwoYcTa_WkKF4EvXGyE?e=1uoQNY)
