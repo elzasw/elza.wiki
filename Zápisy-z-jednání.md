@@ -9,9 +9,9 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 # 2026
 - [27. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQA9uf7ciFuPS5CA4VClqktPASsxFwoYcTa_WkKF4EvXGyE?e=1uoQNY)
 - [17. 2. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQB7zuxiQfavRpAZNxLHucZ5AUccKSnwTnCt276TZyMCoiI?e=wkpJgy)
-- [17. 3. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQACIhBsGjUuSqlQKJ6XqyH1Aa7Gh8XekUjoP7fG7DoQk5s?e=ObcY9G)
-- [21. 4. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCmFvOZbAWAR7s2lxWDfGvvAbfX6gYOW0zPYdD7V5RXhsw?e=Is4fiO)
-- [19. 5. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQDbsybH37AlQ6BhKi_ttGgMAe5o29VUViI790u6-TXA5NU?e=9JejkU)
+- [17. 3. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQACIhBsGjUuSqlQKJ6XqyH1AcKKW0aU04UYrFvg13rMtVU?e=g5yyMr)
+- [21. 4. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCmFvOZbAWAR7s2lxWDfGvvAbfX6gYOW0zPYdD7V5RXhsw?e=hYA25g)
+- [19. 5. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQDbsybH37AlQ6BhKi_ttGgMAe5o29VUViI790u6-TXA5NU?e=3NFPqV)
 - [16. 6. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCD2QSFm90FQa1knzhtJl6nAZVnGCTdkfnUUfF8oY-5Rvs?e=VnfGdE)
 - [21. 7. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQC_jN1_dCFgSJDSitIIfPTeAeazZr8YZMwUVEKNlpgnKUU?e=xvPasp)
 
