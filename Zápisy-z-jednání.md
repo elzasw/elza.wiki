@@ -15,6 +15,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 - [16. 6. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCD2QSFm90FQa1knzhtJl6nAZVnGCTdkfnUUfF8oY-5Rvs?e=VnfGdE)
 - [21. 7. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQC_jN1_dCFgSJDSitIIfPTeAeazZr8YZMwUVEKNlpgnKUU?e=xvPasp)
 - [18. 8. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCqaIw6zhwPR5nU-k-unWIYAZI-VsPKmNJlFjDvc88sSm4?e=EvdD9D)
+- [15. 9. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQDlbrPeMH5vQIdcD6kX0rzUAW-Q0UqK9qn8FlSzhG9lMhI?e=fq8ryB)
 
 # 2025
 - [14. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EbjGmA5etbtOnxyxb_p3KaABimABdlWxQ-a32hnRRYKnAw?e=C186Yk)
