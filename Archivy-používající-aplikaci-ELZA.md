@@ -21,10 +21,10 @@ Archivy a další instituce, kde je aplikace ELZA nasazena **v produkčním pros
  - Archiv České televize
  - Archiv Dopravního podniku hl. m. Prahy
  - Letiště Praha, a. s.
+ - Archiv Policie ČR
  - Archiv Senátu Parlamentu ČR
 
 Archivy, kde je **připravována implementace** aplikace ELZA:
  - Archiv Ministerstva zahraničních věcí
- - Archiv Policie ČR
  - Archiv Centra hasičského hnutí, Přibyslav
  
