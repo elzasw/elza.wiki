@@ -2,9 +2,9 @@ Jednání komunity ELZA se účastní zástupci [Odboru archivní správy a spis
 
 V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozvánek na jednání prosím pište na e-mail: elza-podpora at lightcomp.cz.
 
-**Příští jednání: 15. 12. 2026 v 9:00 Teams**
+**Příští jednání: 19. 1. 2027 v 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/meet/3300770599994786?p=cWfsWTME0C3TIo3gja)
+[Připojit se k online schůzce](https://teams.microsoft.com/meet/3448185680289266?p=ZMXQ1K554U08qzHUox)
 
 # 2026
 - [27. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQA9uf7ciFuPS5CA4VClqktPASsxFwoYcTa_WkKF4EvXGyE?e=1uoQNY)
@@ -18,6 +18,7 @@ V případě zájmu o zařazení do adresáře pro rozesílání novinek a pozv�
 - [15. 9. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQDlbrPeMH5vQIdcD6kX0rzUAW-Q0UqK9qn8FlSzhG9lMhI?e=fq8ryB)
 - [20. 10. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQCpazVJSgOsRarxWWIvFyNeAcr8ckpmxG0q-v5OrhACddk?e=hgMECy)
 - [24. 11. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQAngWCEoNd-R7ttAhC8qWGgAYstvjdRUcCNvyTBM66SHyw?e=fIHO3i)
+- [15. 12. 2026](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/IQDMtUk4nQUeTZm25eQ27x7HAVJJVYYe0rO5OR6q4zY4zko?e=5DxHov)
 
 # 2025
 - [14. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/elza.novinky/EbjGmA5etbtOnxyxb_p3KaABimABdlWxQ-a32hnRRYKnAw?e=C186Yk)
